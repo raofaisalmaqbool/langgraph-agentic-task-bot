@@ -1,0 +1,14 @@
+# Core Framework
+streamlit>=1.31.0
+langgraph>=0.0.40
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-groq>=0.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+dateparser>=1.2.0
+pytz>=2024.1
+
+# Additional dependencies (often required by above packages)
+typing-extensions>=4.5.0
